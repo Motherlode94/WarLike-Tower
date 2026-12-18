@@ -18,3 +18,7 @@ Le dossier racine est déployé sur Cloudflare Pages. `_worker.js` utilise le mo
 3. Vérifier la connexion du propriétaire, le refus d'un compte standard et l'affichage des états réels. Ne jamais committer le jeton.
 
 Les applications Server et Mail nécessitent leur propre migration et leur validation sur Cloudflare ; Tower ne les remplace pas.
+
+## Version
+
+Version 0.1.0 (`package.json`). La politique de sécurité est posée par `_worker.js` sur chaque page servie ; `npm test` lance les tests de sécurité.
